@@ -1,0 +1,26 @@
+.claude
+
+# Rust build artifacts
+target/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug files
+*.pdb
+
+# Backup files
+*.bak
+*.backup
+
+# Test coverage
+tarpaulin-report.html
+cobertura.xml
