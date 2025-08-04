@@ -1,5 +1,11 @@
 # MindKit 🧠
 
+[![Crates.io](https://img.shields.io/crates/v/mindkit.svg)](https://crates.io/crates/mindkit)
+[![Documentation](https://docs.rs/mindkit/badge.svg)](https://docs.rs/mindkit)
+[![License](https://img.shields.io/crates/l/mindkit.svg)](https://github.com/DevOpsDali/mindkit/blob/main/LICENSE)
+[![CI](https://github.com/DevOpsDali/mindkit/workflows/CI/badge.svg)](https://github.com/DevOpsDali/mindkit/actions/workflows/ci.yml)
+[![Rust Version](https://img.shields.io/badge/rust-1.85%2B-blue.svg)](https://www.rust-lang.org)
+
 A Rust library for structured sequential thinking and reasoning patterns for LLMs. MindKit provides a framework-agnostic implementation for organizing thoughts, tracking reasoning processes, and applying different analytical lenses to problems.
 
 ## Overview
